@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "notes": "First version.",
-  "apk": "https://github.com/ArepSenpai/claudesaver-releases/raw/55e3be8eafcd27954c45441f7893fdf6ebca5636/YourDownloader.apk",
-  "sha256": "69d5f4d4c616c728e70f63a370e7f1bbb1c07b88cc0ea1c6dc168422a335a922"
+  "version": "1.0.1",
+  "notes": "Reddit posts can be saved again. Videos and stories keep their sound now: save the silent ones once more. X's GIF posts become real GIFs. New: choose the folder for your downloads in Settings.",
+  "apk": "https://github.com/ArepSenpai/claudesaver-releases/raw/7356c1f75b334f5f6a2ff11c9333ec96591ceec9/YourDownloader.apk",
+  "sha256": "6f707b1ee508a47830e67fa21811635c6cf711e0d6e35b5d07555444f205b092"
 }
