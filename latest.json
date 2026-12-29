@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "notes": "Reddit posts can be saved again. Videos and stories keep their sound now: save the silent ones once more. X's GIF posts become real GIFs. New: choose the folder for your downloads in Settings.",
-  "apk": "https://github.com/ArepSenpai/claudesaver-releases/raw/7356c1f75b334f5f6a2ff11c9333ec96591ceec9/YourDownloader.apk",
-  "sha256": "6f707b1ee508a47830e67fa21811635c6cf711e0d6e35b5d07555444f205b092"
+  "version": "1.1.0",
+  "notes": "New: pick the video quality in Settings: best, smaller files, or ask every time. Instagram videos can be saved in 1080p. Optional logins for X and Threads, for posts that need one, like 18+ ones. Clearer reasons when a post can't be saved, and small fixes.",
+  "apk": "https://github.com/ArepSenpai/claudesaver-releases/raw/45ff129f0c79ed4006d2bda01c87f8d149eef651/YourDownloader.apk",
+  "sha256": "9cf25cd6dab8bc0d9001f1a474655483aef9c5343422d01aa1f1c21002a6886f"
 }
