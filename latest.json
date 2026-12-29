@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "notes": "New: pick the video quality in Settings: best, smaller files, or ask every time. Instagram videos can be saved in 1080p. Optional logins for X and Threads, for posts that need one, like 18+ ones. Clearer reasons when a post can't be saved, and small fixes.",
-  "apk": "https://github.com/ArepSenpai/claudesaver-releases/raw/45ff129f0c79ed4006d2bda01c87f8d149eef651/YourDownloader.apk",
-  "sha256": "9cf25cd6dab8bc0d9001f1a474655483aef9c5343422d01aa1f1c21002a6886f"
+  "version": "1.2.0",
+  "notes": "New: save from TikTok, videos without the watermark and photo slideshows with their music. 18+ posts from Reddit now need a Reddit login, like on X. The app also looks for updates each time you open it. Logging in with Google or Apple doesn't work inside the app, and it now says so instead of showing a white page. If you come from 1.0.1, also new: pick the video quality in Settings, Instagram videos in 1080p, and logins for X and Threads. Plus small fixes.",
+  "apk": "https://github.com/ArepSenpai/claudesaver-releases/raw/7caef6d57abf4671db4a66ceee7bcaf9eed0b3ac/YourDownloader.apk",
+  "sha256": "0950de4b67792ebcd43c33f831182423fc3618a0a3b65d7daa7de454485605bc"
 }
