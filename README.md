@@ -1,8 +1,8 @@
 # YourDownloader
 
-An Android app that saves videos, pictures and GIFs from links to Reddit, X, Instagram, Threads and
-other sites. It needs Android 10 or newer and a phone with a 64-bit ARM processor, which is every
-recent one.
+An Android app that saves videos, pictures and GIFs from links to Reddit, X, Instagram, Threads,
+TikTok and other sites. It needs Android 10 or newer and a phone with a 64-bit ARM processor, which
+is every recent one.
 
 **[Download YourDownloader](https://github.com/ArepSenpai/claudesaver-releases/raw/main/YourDownloader.apk)**
 
@@ -15,7 +15,7 @@ recent one.
 3. Open the downloaded file. Android asks whether your browser may install apps. Allow it, go back,
    and tap **Install**. If Play Protect says that it hasn't seen this app before, tap **Scan app**.
 
-After that the app updates itself. It looks for a new version once a day, and when you tap **Check
+After that the app updates itself. It looks for a new version once a day and when you open it, and when you tap **Check
 for updates** in its settings. The first time you tap **Update**, Android asks whether the app may
 install apps. That is for its own updates.
 
