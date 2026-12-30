@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "notes": "New: save from TikTok, videos without the watermark and photo slideshows with their music. 18+ posts from Reddit now need a Reddit login, like on X. The app also looks for updates each time you open it. Logging in with Google or Apple doesn't work inside the app, and it now says so instead of showing a white page. If you come from 1.0.1, also new: pick the video quality in Settings, Instagram videos in 1080p, and logins for X and Threads. Plus small fixes.",
-  "apk": "https://github.com/ArepSenpai/claudesaver-releases/raw/7caef6d57abf4671db4a66ceee7bcaf9eed0b3ac/YourDownloader.apk",
-  "sha256": "0950de4b67792ebcd43c33f831182423fc3618a0a3b65d7daa7de454485605bc"
+  "version": "1.2.1",
+  "notes": "TikTok links from the Share button work now, for videos and slideshows. Videos that TikTok only plays in its own app say so. Some Reddit GIFs are found much faster. Slow downloads have a \"Copy report\" button that shows where the time went.",
+  "apk": "https://github.com/ArepSenpai/claudesaver-releases/raw/06931eb21663f376fa725987da1401024ea3b6ec/YourDownloader.apk",
+  "sha256": "c103deb6e9379c1458cdabd4ad52d6558fe833fc070b7d13ae788d2a33b8e151"
 }
