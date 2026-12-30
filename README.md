@@ -26,6 +26,13 @@ Every version stays here. Tap a name to download it.
 Android doesn't install an older version over a newer one. Uninstall the app first. That clears its
 list, its logins and its settings, but the files that it saved stay on the phone.
 
+**[Cekau 2.0.1](https://github.com/ArepSenpai/claudesaver-releases/raw/main/versions/Cekau-2.0.1.apk)**, 30 December 2026
+<details><summary>What changed</summary>
+
+- **Yellow and black, like a harimau.** New colors for the app and its icon. Everything else stays the same.
+
+</details>
+
 **[Cekau 2.0.0](https://github.com/ArepSenpai/claudesaver-releases/raw/main/versions/Cekau-2.0.0.apk)**, 30 December 2026
 <details><summary>What changed</summary>
 
