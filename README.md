@@ -1,10 +1,10 @@
-# YourDownloader
+# Cekau
 
-An Android app that saves videos, pictures and GIFs from links to Reddit, X, Instagram, Threads,
-TikTok and other sites. It needs Android 10 or newer and a phone with a 64-bit ARM processor, which
-is every recent one.
+An Android app that saves videos, pictures and GIFs from links to X, Instagram, Threads, TikTok,
+Reddit and other sites. It needs Android 10 or newer and a phone with a 64-bit ARM processor, which
+is every recent one. Before version 2.0.0 it was called YourDownloader.
 
-**[Download YourDownloader](https://github.com/ArepSenpai/claudesaver-releases/raw/main/YourDownloader.apk)**
+**[Download Cekau](https://github.com/ArepSenpai/claudesaver-releases/raw/main/Cekau.apk)**
 
 ## Installing it
 
