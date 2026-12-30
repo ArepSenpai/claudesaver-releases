@@ -1,38 +1,13 @@
 {
-  "version": "2.0.0",
-  "notes": "• YourDownloader is now Cekau. A new name and a new look. Your files, logins and settings stay.\n• Watch it right here. Tap a download to open it. Zoom in, even while a video plays.\n• One post, two sizes. Save the same post again while the first one is still downloading.\n• A new album. New downloads go to the Cekau album. Older files stay where they are.\n• All logins in one place. They have a page of their own in Settings now.\n• Version history. What every version brought. You find it in About.",
+  "version": "2.0.1",
+  "notes": "• Yellow and black, like a harimau. New colors for the app and its icon. Everything else stays the same.",
   "changes": [
     {
-      "title": "YourDownloader is now Cekau",
-      "text": "A new name and a new look. Your files, logins and settings stay.",
+      "title": "Yellow and black, like a harimau",
+      "text": "New colors for the app and its icon. Everything else stays the same.",
       "icon": "app"
-    },
-    {
-      "title": "Watch it right here",
-      "text": "Tap a download to open it. Zoom in, even while a video plays.",
-      "icon": "play"
-    },
-    {
-      "title": "One post, two sizes",
-      "text": "Save the same post again while the first one is still downloading.",
-      "icon": "quality"
-    },
-    {
-      "title": "A new album",
-      "text": "New downloads go to the Cekau album. Older files stay where they are.",
-      "icon": "folder"
-    },
-    {
-      "title": "All logins in one place",
-      "text": "They have a page of their own in Settings now.",
-      "icon": "settings"
-    },
-    {
-      "title": "Version history",
-      "text": "What every version brought. You find it in About.",
-      "icon": "history"
     }
   ],
-  "apk": "https://github.com/ArepSenpai/claudesaver-releases/raw/245ffe33f278617776f4db1b04c4c2c59e688e1f/Cekau.apk",
-  "sha256": "40bb5b3a9058d6644b96829b7fba5bd8bfe112689f8479a93abb7b2af26216b2"
+  "apk": "https://github.com/ArepSenpai/claudesaver-releases/raw/8c72844ad3cd61468852201186e11eec71c0fed1/Cekau.apk",
+  "sha256": "a6c3c04edb2e8558c335b9472137d8a1c43e360fa3b8d32703ad365fa3eec09f"
 }
