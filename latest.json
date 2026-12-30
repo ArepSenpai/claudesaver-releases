@@ -1,6 +1,38 @@
 {
-  "version": "1.2.1",
-  "notes": "TikTok links from the Share button work now, for videos and slideshows. Videos that TikTok only plays in its own app say so. Some Reddit GIFs are found much faster. Slow downloads have a \"Copy report\" button that shows where the time went.",
-  "apk": "https://github.com/ArepSenpai/claudesaver-releases/raw/06931eb21663f376fa725987da1401024ea3b6ec/YourDownloader.apk",
-  "sha256": "c103deb6e9379c1458cdabd4ad52d6558fe833fc070b7d13ae788d2a33b8e151"
+  "version": "2.0.0",
+  "notes": "• YourDownloader is now Cekau. A new name and a new look. Your files, logins and settings stay.\n• Watch it right here. Tap a download to open it. Zoom in, even while a video plays.\n• One post, two sizes. Save the same post again while the first one is still downloading.\n• A new album. New downloads go to the Cekau album. Older files stay where they are.\n• All logins in one place. They have a page of their own in Settings now.\n• Version history. What every version brought. You find it in About.",
+  "changes": [
+    {
+      "title": "YourDownloader is now Cekau",
+      "text": "A new name and a new look. Your files, logins and settings stay.",
+      "icon": "app"
+    },
+    {
+      "title": "Watch it right here",
+      "text": "Tap a download to open it. Zoom in, even while a video plays.",
+      "icon": "play"
+    },
+    {
+      "title": "One post, two sizes",
+      "text": "Save the same post again while the first one is still downloading.",
+      "icon": "quality"
+    },
+    {
+      "title": "A new album",
+      "text": "New downloads go to the Cekau album. Older files stay where they are.",
+      "icon": "folder"
+    },
+    {
+      "title": "All logins in one place",
+      "text": "They have a page of their own in Settings now.",
+      "icon": "settings"
+    },
+    {
+      "title": "Version history",
+      "text": "What every version brought. You find it in About.",
+      "icon": "history"
+    }
+  ],
+  "apk": "https://github.com/ArepSenpai/claudesaver-releases/raw/245ffe33f278617776f4db1b04c4c2c59e688e1f/Cekau.apk",
+  "sha256": "40bb5b3a9058d6644b96829b7fba5bd8bfe112689f8479a93abb7b2af26216b2"
 }
